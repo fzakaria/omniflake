@@ -2,20 +2,20 @@
  "baseUrl": "https://github.com/fzakaria/omniflake/releases/download",
  "files": {
   "candidates.jsonl": {
-   "narHash": "sha256-5UEd7CziKHBqRS7O//qC4KE8FOqcJtIOqMgzPZP4bpg=",
-   "tag": "data-20261130"
+   "narHash": "sha256-Y8E6AUlrQrBFyDwzcPZR1/YqXOLMOUqiosAq+Z/xpdA=",
+   "tag": "data-20261202"
   },
   "pins.jsonl": {
-   "narHash": "sha256-Qu9nS8AhZGHSjnIGGFSjy1qfHDa9G2MlacEzZcPhHic=",
-   "tag": "data-20261130"
+   "narHash": "sha256-1FKMkadsuuoo9KeBrKUv2mnuKS8NqIq/rlkIm1+7yRA=",
+   "tag": "data-20261202"
   },
   "rejects.jsonl": {
-   "narHash": "sha256-uLKm0NE1d4j7dzkY3FYrOTsWP6g0+Fd7iQ7th6mYPkw=",
-   "tag": "data-20261130"
+   "narHash": "sha256-tsw1wwXp0Dqdh9hHMPv+8cnxYTRiMD7rx0KZ2UWJe7Y=",
+   "tag": "data-20261202"
   },
   "resolved.jsonl": {
-   "narHash": "sha256-kmucaC+4M0zWal+HnQ1bEFnpQEErVX5q5yi6csoxULM=",
-   "tag": "data-20261130"
+   "narHash": "sha256-tAVMTgSWb0ZoPnEs688O2hEYHwWBIb9VysYkgBEM7cQ=",
+   "tag": "data-20261202"
   }
  },
  "version": 1
