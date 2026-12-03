@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794665587,
-        "narHash": "sha256-36QDw2AwNFNq5mBQkP7O5YKjlXnMZ9vew6Sbx1ZiJ2I=",
+        "lastModified": 1795061109,
+        "narHash": "sha256-/RMHD3BaetGgtyYYWntZEgsGjdrqcpxVJcamzvaxQGQ=",
         "owner": "Tianxia-Core",
         "repo": "TianxiaOS",
-        "rev": "c8de572ec5faeeb30c2500a105f2adf7ef29d6ed",
+        "rev": "f137f76446d0c1a0426774a2984597cb1628c8fa",
         "type": "github"
       },
       "original": {
