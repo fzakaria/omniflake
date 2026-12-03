@@ -33,6 +33,7 @@ Mic92/fast-nix-gc
 Mic92/nix-tarmac
 nab138/iloader
 nikitawootten/flake-graph
+niri-wm/niri
 nix-community/nix-direnv
 nix-community/nix-unit
 NotAShelf/flint
