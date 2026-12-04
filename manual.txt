@@ -10,6 +10,7 @@
 AceSLS/SLSsteam
 AdnanHodzic/auto-cpufreq
 akitaonrails/ai-memory
+Arkanista/KVision
 b3nj5m1n/xdg-ninja
 blip-net/nix
 dfrankland/envoluntary
