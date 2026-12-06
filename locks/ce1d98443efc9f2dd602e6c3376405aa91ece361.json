@@ -8,16 +8,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1779481813,
-        "narHash": "sha256-fo5Bj5he2rFdtdjHrFcnv66IRIyLYOxPiYE0b0Jplas=",
+        "lastModified": 1794409177,
+        "narHash": "sha256-RuQZ6PPy2FwKprKcahKTsWxcY1lUb26teBxtS5ktPLA=",
         "owner": "OlaProeis",
         "repo": "Ferrite",
-        "rev": "ac4f36695e5b60a0a41fe64a458e0c2279fca13c",
+        "rev": "91093ef66e544351695183cb6bb77cac084e8720",
         "type": "github"
       },
       "original": {
         "owner": "OlaProeis",
-        "ref": "v0.3.0",
+        "ref": "v0.3.1",
         "repo": "Ferrite",
         "type": "github"
       }
@@ -42,11 +42,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794756927,
-        "narHash": "sha256-IfuPcOpwC+bYvBdtUhA9hHhY7xV7k9T5LeOTZFiJB4o=",
+        "lastModified": 1796369363,
+        "narHash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "b349185bb79c7cf7ad8ea8c097931730bf473c71",
+        "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
         "type": "github"
       },
       "original": {
