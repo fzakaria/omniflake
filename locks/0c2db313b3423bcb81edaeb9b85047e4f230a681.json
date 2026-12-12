@@ -1,0 +1,222 @@
+{
+  "nodes": {
+    "alibaba-puhuiti-source": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1788231068,
+        "narHash": "sha256-Wd8DM//apRxbRl0nrWOGBlTTGeqWW6a5chaDppOthnk=",
+        "owner": "flyanx",
+        "repo": "html-poster-to-psd",
+        "rev": "edd4e6fb00ce2a269d139fbc4051e7ec114cb330",
+        "type": "github"
+      },
+      "original": {
+        "owner": "flyanx",
+        "repo": "html-poster-to-psd",
+        "type": "github"
+      }
+    },
+    "fcitx5-theme-mint": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1740912123,
+        "narHash": "sha256-RnQ0D78+e0wQXoWZ09D5JQsDjwxinbPmtEV04ygl+5E=",
+        "owner": "witt-bit",
+        "repo": "fcitx5-theme-mint",
+        "rev": "8dd62ead4d32063ba72bca1c4dcc967d73764ad1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "witt-bit",
+        "repo": "fcitx5-theme-mint",
+        "type": "github"
+      }
+    },
+    "fdm": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791717381,
+        "narHash": "sha256-5QHoCCbL0S9XJXHislFVJJbKViEC/ucdQlUeviDUAN8=",
+        "owner": "kreutzi",
+        "repo": "nix-FDM",
+        "rev": "cf3e055309958b3067bb10825af728beed0da5f8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kreutzi",
+        "repo": "nix-FDM",
+        "type": "github"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796790674,
+        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "master",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "nix-vscode-extensions": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796999617,
+        "narHash": "sha256-GfmmFRfI3qNJTBCagbCZezVQV8fOZJa2w9OzB+clR0A=",
+        "owner": "nix-community",
+        "repo": "nix-vscode-extensions",
+        "rev": "6296b04c1cdee023ec97ee8c0bfc36576b7587de",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nix-vscode-extensions",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+      }
+    },
+    "noctalia": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "lastModified": 1797024899,
+        "narHash": "sha256-07RDExM3aHvgAWtB2RpDlF6FfJSfEPXpSskfmct363E=",
+        "owner": "noctalia-dev",
+        "repo": "noctalia",
+        "rev": "e5c771ee5f3956628a093ed2b9e2f89224aded33",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "ref": "cachix",
+        "repo": "noctalia",
+        "type": "github"
+      }
+    },
+    "oh-my-rime": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796697110,
+        "narHash": "sha256-+jKK0DnaUmqltGxuMYBOrD3myO0I0XgQxMwBMxoLQJA=",
+        "owner": "Mintimate",
+        "repo": "oh-my-rime",
+        "rev": "53a9a25e7da81d73bebdd9940478f3d95182c69b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Mintimate",
+        "repo": "oh-my-rime",
+        "type": "github"
+      }
+    },
+    "qbittorrent-search-plugins": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796980506,
+        "narHash": "sha256-R+xd66iOiDKHQk2r7E5rY86zChasnO86MRdsKIKlV/w=",
+        "owner": "qbittorrent",
+        "repo": "search-plugins",
+        "rev": "f6baf40d9742c12c91092a9c129f1b97f5da0d97",
+        "type": "github"
+      },
+      "original": {
+        "owner": "qbittorrent",
+        "repo": "search-plugins",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "alibaba-puhuiti-source": "alibaba-puhuiti-source",
+        "fcitx5-theme-mint": "fcitx5-theme-mint",
+        "fdm": "fdm",
+        "home-manager": "home-manager",
+        "nix-vscode-extensions": "nix-vscode-extensions",
+        "nixpkgs": "nixpkgs",
+        "noctalia": "noctalia",
+        "oh-my-rime": "oh-my-rime",
+        "qbittorrent-search-plugins": "qbittorrent-search-plugins",
+        "vscode-markdown-style": "vscode-markdown-style",
+        "wallpapers": "wallpapers"
+      }
+    },
+    "vscode-markdown-style": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796501489,
+        "narHash": "sha256-/61XHNgl52zJpuUGvRG4g1OwDgW/A3b3U65TWbeV5Wk=",
+        "owner": "liuxunchenglxc",
+        "repo": "my_vscode_markdown_style",
+        "rev": "590a650e87127e3206ca9b34a34514d82198f850",
+        "type": "github"
+      },
+      "original": {
+        "owner": "liuxunchenglxc",
+        "repo": "my_vscode_markdown_style",
+        "type": "github"
+      }
+    },
+    "wallpapers": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796306456,
+        "narHash": "sha256-4ZfomSWKSecVxTyL2Ow0/Z/NwtiZG3+05/2l7meXrGo=",
+        "owner": "liuxunchenglxc",
+        "repo": "my_wallpapers",
+        "rev": "84b35963af2dc296913ece742bfd2f56add6f3c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "liuxunchenglxc",
+        "repo": "my_wallpapers",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
