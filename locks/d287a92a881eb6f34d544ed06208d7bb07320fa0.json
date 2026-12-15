@@ -84,11 +84,11 @@
     "macher-agent": {
       "flake": false,
       "locked": {
-        "lastModified": 1795244471,
-        "narHash": "sha256-/WJVufp6FJ5ZjduMldRFQNP/oxSgiEUwgGAY48Z/t3E=",
+        "lastModified": 1797097077,
+        "narHash": "sha256-XAwPpd02eRr54c3RhtMlAbrvnQ3ZcfvaeUnF4yVzzR4=",
         "owner": "elij",
         "repo": "macher-agent",
-        "rev": "e17a50b344fead8fe5527fa37848820c4694da9a",
+        "rev": "8bb3fd75c1408a602cf5bb452f23e48835aa0382",
         "type": "github"
       },
       "original": {

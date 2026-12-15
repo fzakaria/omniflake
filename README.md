@@ -38,11 +38,11 @@ something from it.
 
 <!-- BEGIN index-status -->
 
-- **19,772 flakes** in the index, from **19,995 in the library tier** (241 could not be pinned, 0 not yet pinned)
-- 1,902 ship no usable lock file and use one computed by Nix
+- **19,817 flakes** in the index, from **20,040 in the library tier** (241 could not be pinned, 0 not yet pinned)
+- 1,908 ship no usable lock file and use one computed by Nix
 - 18 held at an earlier revision, their newer one having failed to pin
 - One `follows` line in your flake redirects `nixpkgs` in every one of them
-- Last updated 2026-12-13
+- Last updated 2026-12-15
 <!-- END index-status -->
 
 ## Quickstart
