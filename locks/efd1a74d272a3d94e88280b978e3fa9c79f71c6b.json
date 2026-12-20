@@ -3,11 +3,11 @@
     "nix-home-utils": {
       "flake": false,
       "locked": {
-        "lastModified": 1791029472,
-        "narHash": "sha256-uwn4NpOGBMp4EFNA70hSbvjfYaHSU6AiaydORyY7tS4=",
+        "lastModified": 1796002843,
+        "narHash": "sha256-mePzUMndr59Dg8TwO8QQvtS2mtfUs4p5UIJV7lYlDPQ=",
         "owner": "JakeHPark",
         "repo": "nix-home-utils",
-        "rev": "b56bb4d667edbe544fce899843845c63f8de9487",
+        "rev": "1474544e3098b07b6787285b23a6a55e0ea7fccc",
         "type": "github"
       },
       "original": {
@@ -18,11 +18,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1791594108,
-        "narHash": "sha256-XK4KceonkwD8LuMAt/vNrz982mXJM5jeHAxMwsUXXAQ=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "6510408d147d8c5e6d76043e899e9251756f6a75",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {

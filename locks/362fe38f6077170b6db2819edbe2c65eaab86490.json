@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "sung-src": "sung-src"
+      }
+    },
+    "sung-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791612569,
+        "narHash": "sha256-MCBI6J+DfP5cGg0pKk2ZNFe2gu7/QjNUPqUiTLBRq3w=",
+        "owner": "yappologistic",
+        "repo": "Sung",
+        "rev": "2edcaff81ce96363c4f9de275944a2ce53770772",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yappologistic",
+        "repo": "Sung",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
