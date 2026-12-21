@@ -1,0 +1,62 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1782847189,
+        "narHash": "sha256-twXPFqFsrrY5r28Zh7Homgcp2gUMBgQ6WDS98Q/3xFI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "b6018f87da91d19d0ab4cf979885689b469cdd41",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "remarkable-sdk": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "xochitl-helpers": "xochitl-helpers"
+      },
+      "locked": {
+        "lastModified": 1797869505,
+        "narHash": "sha256-8CWNLroddgHQcz5iaEI4pVkyGThzbNJeyrLz+WDBBEo=",
+        "owner": "cyprienruffino",
+        "repo": "remarkable-appload-devtools",
+        "rev": "07f65c1a598eb4495ccbde0ea79063ca480dc472",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cyprienruffino",
+        "repo": "remarkable-appload-devtools",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "remarkable-sdk": "remarkable-sdk"
+      }
+    },
+    "xochitl-helpers": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797869479,
+        "narHash": "sha256-d9U+DuQEX9gksKQx6rd4HWWfQC6KUQBHdrN7rH/dI+E=",
+        "owner": "cyprienruffino",
+        "repo": "xochitl-helpers",
+        "rev": "4011f8bba11f768fbadb6e64bebd9994747e125d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cyprienruffino",
+        "repo": "xochitl-helpers",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
