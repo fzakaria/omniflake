@@ -46,6 +46,7 @@ nix-darwin/nix-darwin
 NixOS/nixos-hardware
 numtide/treefmt-nix
 ryantm/agenix
+xddxdd/nix-cachyos-kernel
 # keep-sorted end
 
 # Flakes that hand out nixpkgs channels. nixpkgs-multiverse carries the
