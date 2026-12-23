@@ -1,0 +1,103 @@
+{
+  "nodes": {
+    "gnome-setup": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790697129,
+        "narHash": "sha256-YvSvP6i64WPDH4yVqJKqu7csz7z+S0jEreJlSDFdFAs=",
+        "ref": "refs/heads/main",
+        "rev": "31edecb463b72de27f590049fb8eb730e22e29e1",
+        "revCount": 87,
+        "type": "git",
+        "url": "https://gitlab.gnome.org/Teams/STF/setup.git"
+      },
+      "original": {
+        "rev": "31edecb463b72de27f590049fb8eb730e22e29e1",
+        "type": "git",
+        "url": "https://gitlab.gnome.org/Teams/STF/setup.git"
+      }
+    },
+    "installer": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795930762,
+        "narHash": "sha256-06j+4HwNAYRsvyFbJea34PJ8R60tNKUgInPik+tA/ko=",
+        "owner": "tuna-os",
+        "repo": "installer",
+        "rev": "b15c0ec82c5a71d82891b868be255ceb0a7bce07",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tuna-os",
+        "repo": "installer",
+        "rev": "b15c0ec82c5a71d82891b868be255ceb0a7bce07",
+        "type": "github"
+      }
+    },
+    "nixos-bootc": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1795305676,
+        "narHash": "sha256-gM3JHjLQF90/41bkG2KwGlKCl9fRUE+tiqF8SnD8WMs=",
+        "owner": "yeetypete",
+        "repo": "nixos-bootc",
+        "rev": "2e4f1a4133c53af2fe97cbc48494a07b0d6de4a0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yeetypete",
+        "repo": "nixos-bootc",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1793341285,
+        "narHash": "sha256-Y1CiZ4SoBUjLQyQM/pY+rS2dXD3CHLPstF0lmOc73D4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "1c89083e451e891152365b799595cf7790a43325",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "gnome-setup": "gnome-setup",
+        "installer": "installer",
+        "nixos-bootc": "nixos-bootc",
+        "nixpkgs": [
+          "nixos-bootc",
+          "nixpkgs"
+        ],
+        "tunaos": "tunaos"
+      }
+    },
+    "tunaos": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796176567,
+        "narHash": "sha256-2ESpEwj2mD2T/xNMzq1wlZlLFi1n98Wf+dXo8tSW/ms=",
+        "owner": "tuna-os",
+        "repo": "tunaOS",
+        "rev": "dbd8796b0629566abfbd6e6ca99b3e1ce034bc66",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tuna-os",
+        "repo": "tunaOS",
+        "rev": "dbd8796b0629566abfbd6e6ca99b3e1ce034bc66",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
