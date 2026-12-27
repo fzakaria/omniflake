@@ -1,0 +1,239 @@
+{
+  "nodes": {
+    "catppuccin": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1787752705,
+        "narHash": "sha256-9eJSxncX01i6tV/yushVG0+JadQhdll+aNfyDT3YvWg=",
+        "owner": "catppuccin",
+        "repo": "nix",
+        "rev": "30ad3b76f1b20ed045d1dfd10ac2f3d89ff1df50",
+        "type": "github"
+      },
+      "original": {
+        "owner": "catppuccin",
+        "ref": "release-26.05",
+        "repo": "nix",
+        "type": "github"
+      }
+    },
+    "claude-desktop": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1790632875,
+        "narHash": "sha256-ovY0ssXI4mfcLMa/bS5azndpke3qa0QOOxJgmj7sAXw=",
+        "owner": "poeck",
+        "repo": "claude-desktop-nix-flake",
+        "rev": "55ba585546fe222bf18f391a98c1ee60f79684d2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "poeck",
+        "repo": "claude-desktop-nix-flake",
+        "type": "github"
+      }
+    },
+    "flake-utils": {
+      "inputs": {
+        "systems": "systems"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795827905,
+        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "junos": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1796044944,
+        "narHash": "sha256-M37y2LwJY8pYrk4K4DR9fPn5WhU3uu5dcDbyyyLcO+8=",
+        "owner": "alexandre-carmone",
+        "repo": "Junos",
+        "rev": "60f82a4668821e278bef678ff4c626aa8e5979ac",
+        "type": "github"
+      },
+      "original": {
+        "owner": "alexandre-carmone",
+        "repo": "Junos",
+        "type": "github"
+      }
+    },
+    "kstars": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797925470,
+        "narHash": "sha256-aRp2WwwdjKFcX5HWN2tEMypmn/USJZmJ9W/BLqnSKN8=",
+        "owner": "alexandre-carmone",
+        "repo": "kstars",
+        "rev": "3d27d542b8d9fa9c7ac224edb2926568fb5776f2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "alexandre-carmone",
+        "repo": "kstars",
+        "rev": "3d27d542b8d9fa9c7ac224edb2926568fb5776f2",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1787640266,
+        "narHash": "sha256-tbu/95O8ZRmCj0kfSiDvz3YT7GSnD0fO6cxLRVYtXnU=",
+        "rev": "f4f698677b11021a8f84f452e23ae9ef2427bec3",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.8409.f4f698677b11/nixexprs.tar.xz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-26.05/nixexprs.tar.xz"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1797330575,
+        "narHash": "sha256-ALuecppamsxoguv3rr9i8+mxmDzhYZ/yFmf/JUdNpmU=",
+        "owner": "alexandre-carmone",
+        "repo": "nixpkgs",
+        "rev": "acb24ea29e3b03793886310cef904d4602990acd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "alexandre-carmone",
+        "repo": "nixpkgs",
+        "rev": "acb24ea29e3b03793886310cef904d4602990acd",
+        "type": "github"
+      }
+    },
+    "noctalia": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797266745,
+        "narHash": "sha256-NZYIlTZcO6xKtGzzVaUQIg4oS7UyZ+aA7Yf1aXy9p50=",
+        "owner": "noctalia-dev",
+        "repo": "noctalia",
+        "rev": "ff89abd23aac80dfcfb2526b8741d066259fb17e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "noctalia",
+        "type": "github"
+      }
+    },
+    "ost-src": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797005208,
+        "narHash": "sha256-FwhynR37f0li/ZfwD/ivhndx/xb4LV6JvTmmzcjusa0=",
+        "ref": "refs/heads/main",
+        "rev": "f7e51ece55fc46c46e03e68854c5de3804b4e781",
+        "revCount": 3388,
+        "type": "git",
+        "url": "file:///home/alexandre/Projects/OST"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:///home/alexandre/Projects/OST"
+      }
+    },
+    "root": {
+      "inputs": {
+        "catppuccin": "catppuccin",
+        "claude-desktop": "claude-desktop",
+        "home-manager": "home-manager",
+        "junos": "junos",
+        "kstars": "kstars",
+        "nixpkgs": "nixpkgs_2",
+        "noctalia": "noctalia",
+        "ost-src": "ost-src"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "junos",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1776914043,
+        "narHash": "sha256-qug5r56yW1qOsjSI99l3Jm15JNT9CvS2otkXNRNtrPI=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "2d35c4358d7de3a0e606a6e8b27925d981c01cc3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "systems": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
