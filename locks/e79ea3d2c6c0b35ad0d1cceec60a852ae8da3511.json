@@ -477,16 +477,16 @@
         "systems": "systems_5"
       },
       "locked": {
-        "lastModified": 1794297707,
-        "narHash": "sha256-fHk3UDQAbPo03NI6IRypKVFT7CL2VMMHPzXoOQE4+cU=",
+        "lastModified": 1796973572,
+        "narHash": "sha256-XjF2fw0pml0pmF1yR+VsZ7Ea1YmrCrXuFdsAoLpn2bo=",
         "owner": "HelloWorld017",
         "repo": "midnightway",
-        "rev": "cbe690e59d85cc37eccdd8994998403d148136c8",
+        "rev": "6bd365228ff22cd15fe99b27f4e76b8200326f35",
         "type": "github"
       },
       "original": {
         "owner": "HelloWorld017",
-        "ref": "flakes-v1.4.0",
+        "ref": "flakes-v1.5.0",
         "repo": "midnightway",
         "type": "github"
       }
@@ -569,11 +569,11 @@
     },
     "nixpkgs-latest": {
       "locked": {
-        "lastModified": 1793494649,
-        "narHash": "sha256-Thn0OE71NF80ZfOMGCgJvKtbCcnnz0fToT/qsvb/Gtc=",
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "d357a2b54f0b6dc4aeb4e993190a52cf151b6f24",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
