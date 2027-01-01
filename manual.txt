@@ -41,6 +41,7 @@ NotAShelf/flint
 quickshell-mirror/quickshell
 RayLabsHQ/gitea-mirror
 RimSort/RimSort
+SINGH-RAJVEER/nixbox
 sini/files
 sophronesis/prpkgs
 unslothai/llama.cpp
